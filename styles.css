@@ -1,0 +1,52 @@
+.gimg-guard-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 6px 8px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #d97706;
+  background-color: #fffbeb;
+  color: #78350f;
+  font-family: "Google Sans", Roboto, Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  z-index: 20;
+}
+
+.gimg-guard-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.gimg-guard-btn {
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: 1px solid #b45309;
+  background-color: #d97706;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.gimg-guard-btn:hover {
+  background-color: #b45309;
+}
+
+.gimg-guard-btn-secondary {
+  background-color: transparent;
+  color: #78350f;
+}
+
+.gimg-guard-btn-secondary:hover {
+  background-color: rgba(180, 83, 9, 0.1);
+}
+
+.gimg-guard-status {
+  font-size: 12px;
+  font-style: italic;
+}

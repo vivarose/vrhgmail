@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Gmail Image Mode Guard",
+  "version": "0.1.0",
+  "description": "Detects pasted images in Gmail plain-text compose mode and offers to switch to rich text while preserving the image.",
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
